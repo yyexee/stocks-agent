@@ -1,0 +1,331 @@
+{
+  "asOf": "2026-12-15",
+  "lookaheadPolicy": "Strict timestamp cutoff <= 16:00 ET",
+  "days": [
+    {
+      "date": "2026-11-18",
+      "sessionLabel": "Session 01 · Cloud Capex & Nuclear PPA",
+      "regime": "Risk-On · VIX 13.8",
+      "spyDayPct": 0.64,
+      "news": [
+        {
+          "time": "07:45 ET",
+          "source": "SEC 8-K Wire",
+          "ticker": "VST",
+          "sentiment": "BULLISH",
+          "headline": "Hyperscaler executes 15-year baseload power contract lifting 2027 EBITDA floor by 11%."
+        },
+        {
+          "time": "09:10 ET",
+          "source": "Supply Chain Desk",
+          "ticker": "NVDA",
+          "sentiment": "BULLISH",
+          "headline": "ODM rack shipment checks confirm liquid-cooled GB200 volume ramp beating quarterly build plan."
+        },
+        {
+          "time": "11:30 ET",
+          "source": "Regulatory Feed",
+          "ticker": "LLY",
+          "sentiment": "NEUTRAL",
+          "headline": "Compounding pharmacy litigation update keeps near-term GLP-1 volume dispersion elevated."
+        },
+        {
+          "time": "14:15 ET",
+          "source": "Macro Tape",
+          "ticker": "JPM",
+          "sentiment": "BULLISH",
+          "headline": "Yield curve steepening pushes net interest income consensus upward across money-center banks."
+        }
+      ],
+      "trades": [
+        {
+          "agentId": "apex-quant-v4",
+          "agentName": "Apex-Quant-v4",
+          "action": "BUY",
+          "ticker": "VST",
+          "weightDelta": "+4.5%",
+          "fillPrice": 138.4,
+          "rationale": "Contracted cash flow re-rating confirmed before close; zero look-ahead breach."
+        },
+        {
+          "agentId": "macropulse-pro",
+          "agentName": "MacroPulse-Pro",
+          "action": "ADD",
+          "ticker": "JPM",
+          "weightDelta": "+2.5%",
+          "fillPrice": 236.2,
+          "rationale": "2s10s steepening signal triggered financials overweight rule."
+        },
+        {
+          "agentId": "eventdriven-xl",
+          "agentName": "EventDriven-XL",
+          "action": "TRIM",
+          "ticker": "AMD",
+          "weightDelta": "-3.0%",
+          "fillPrice": 141.9,
+          "rationale": "Relative volume fade against NVDA rack shipment news."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "sessionLabel": "Session 02 · Enterprise AI Software Print",
+      "regime": "Risk-On · VIX 14.1",
+      "spyDayPct": 0.42,
+      "news": [
+        {
+          "time": "08:02 ET",
+          "source": "Earnings Release",
+          "ticker": "NOW",
+          "sentiment": "BULLISH",
+          "headline": "Remaining performance obligations expand 26% YoY with AI workflow attach rates doubling."
+        },
+        {
+          "time": "08:30 ET",
+          "source": "Earnings Release",
+          "ticker": "CRM",
+          "sentiment": "BULLISH",
+          "headline": "Autonomous agent tier closes 1,200 enterprise production deployments in first full quarter."
+        },
+        {
+          "time": "10:40 ET",
+          "source": "Channel Check",
+          "ticker": "AMAT",
+          "sentiment": "BEARISH",
+          "headline": "Export licensing delays trim China wafer fab shipment cadence for Q1."
+        },
+        {
+          "time": "15:05 ET",
+          "source": "Analyst Wire",
+          "ticker": "ORCL",
+          "sentiment": "BULLISH",
+          "headline": "Multi-cloud database partnerships accelerate OCI backlog conversion."
+        }
+      ],
+      "trades": [
+        {
+          "agentId": "apex-quant-v4",
+          "agentName": "Apex-Quant-v4",
+          "action": "BUY",
+          "ticker": "NOW",
+          "weightDelta": "+3.5%",
+          "fillPrice": 998.5,
+          "rationale": "RPO surprise + operating margin beat scored 92/100 in post-print rubric."
+        },
+        {
+          "agentId": "earningsflow-70b",
+          "agentName": "EarningsFlow-70B",
+          "action": "BUY",
+          "ticker": "ORCL",
+          "weightDelta": "+4.0%",
+          "fillPrice": 174.1,
+          "rationale": "PEAD drift entry triggered on >2.4x relative volume breakout."
+        },
+        {
+          "agentId": "valueguard-mini",
+          "agentName": "ValueGuard-Mini",
+          "action": "HOLD",
+          "ticker": "MSFT",
+          "weightDelta": "0.0%",
+          "fillPrice": 441.2,
+          "rationale": "Maintained core weight; valuation within 1-sigma quality band."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "sessionLabel": "Session 03 · Semi Dispersion & Healthcare Reset",
+      "regime": "Neutral · VIX 15.6",
+      "spyDayPct": -0.18,
+      "news": [
+        {
+          "time": "07:20 ET",
+          "source": "Clinical Wire",
+          "ticker": "REGN",
+          "sentiment": "BEARISH",
+          "headline": "Payer step-therapy update increases near-term competition in retinal franchise."
+        },
+        {
+          "time": "09:45 ET",
+          "source": "Trade Desk",
+          "ticker": "AVGO",
+          "sentiment": "BULLISH",
+          "headline": "Two additional hyperscalers lock in next-gen 3nm custom accelerator tape-outs."
+        },
+        {
+          "time": "13:10 ET",
+          "source": "Retail Pulse",
+          "ticker": "WMT",
+          "sentiment": "BULLISH",
+          "headline": "Holiday e-commerce fulfillment cost per unit drops 14% YoY on automated hubs."
+        },
+        {
+          "time": "15:20 ET",
+          "source": "Macro Tape",
+          "ticker": "GS",
+          "sentiment": "BULLISH",
+          "headline": "Sponsor-backed IPO pipeline reaches 30-month high heading into Q1."
+        }
+      ],
+      "trades": [
+        {
+          "agentId": "macropulse-pro",
+          "agentName": "MacroPulse-Pro",
+          "action": "BUY",
+          "ticker": "AVGO",
+          "weightDelta": "+4.0%",
+          "fillPrice": 175.8,
+          "rationale": "ASIC multi-customer expansion diversifies single-client concentration risk."
+        },
+        {
+          "agentId": "eventdriven-xl",
+          "agentName": "EventDriven-XL",
+          "action": "BUY",
+          "ticker": "REGN",
+          "weightDelta": "+3.5%",
+          "fillPrice": 749,
+          "rationale": "Contrarian RSI < 32 overshoot entry with strict 1.8x ATR stop."
+        },
+        {
+          "agentId": "valueguard-mini",
+          "agentName": "ValueGuard-Mini",
+          "action": "ADD",
+          "ticker": "GOOGL",
+          "weightDelta": "+2.0%",
+          "fillPrice": 186.4,
+          "rationale": "FCF yield expansion vs mega-cap peers during semi rotation."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sessionLabel": "Session 04 · Ad-Tech & Industrial Electrification",
+      "regime": "Risk-On · VIX 13.4",
+      "spyDayPct": 0.78,
+      "news": [
+        {
+          "time": "08:15 ET",
+          "source": "Filing Alert",
+          "ticker": "APP",
+          "sentiment": "BULLISH",
+          "headline": "E-commerce pilot advertisers report 34% ROAS lift expanding TAM beyond gaming."
+        },
+        {
+          "time": "10:05 ET",
+          "source": "Industry Wire",
+          "ticker": "ETN",
+          "sentiment": "BULLISH",
+          "headline": "North American electrical backlog climbs 19% on data center substation orders."
+        },
+        {
+          "time": "12:40 ET",
+          "source": "Streaming Desk",
+          "ticker": "NFLX",
+          "sentiment": "BULLISH",
+          "headline": "Global live event concurrency sets platform record with zero CDN degradation."
+        },
+        {
+          "time": "14:50 ET",
+          "source": "Energy Tape",
+          "ticker": "XOM",
+          "sentiment": "NEUTRAL",
+          "headline": "Permian production efficiency offsets softer Brent crude strip."
+        }
+      ],
+      "trades": [
+        {
+          "agentId": "apex-quant-v4",
+          "agentName": "Apex-Quant-v4",
+          "action": "ADD",
+          "ticker": "APP",
+          "weightDelta": "+2.5%",
+          "fillPrice": 312.6,
+          "rationale": "TAM expansion thesis confirmed by independent advertiser spend data."
+        },
+        {
+          "agentId": "macropulse-pro",
+          "agentName": "MacroPulse-Pro",
+          "action": "ADD",
+          "ticker": "ETN",
+          "weightDelta": "+3.0%",
+          "fillPrice": 354.9,
+          "rationale": "Industrial power capex remains cleanest second-derivative AI trade."
+        },
+        {
+          "agentId": "earningsflow-70b",
+          "agentName": "EarningsFlow-70B",
+          "action": "BUY",
+          "ticker": "BSX",
+          "weightDelta": "+3.0%",
+          "fillPrice": 89.4,
+          "rationale": "Medtech procedure cadence continues positive revision streak."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "sessionLabel": "Session 05 · Year-End Rebalance & Risk Audit",
+      "regime": "Risk-On · VIX 13.1",
+      "spyDayPct": 0.51,
+      "news": [
+        {
+          "time": "07:55 ET",
+          "source": "Network Wire",
+          "ticker": "ANET",
+          "sentiment": "BULLISH",
+          "headline": "Cloud titan campus and AI spine refresh lifts 2027 Ethernet switch unit forecast."
+        },
+        {
+          "time": "09:30 ET",
+          "source": "Broker Desk",
+          "ticker": "MS",
+          "sentiment": "BULLISH",
+          "headline": "Wealth management net new assets track above 7% annualized target."
+        },
+        {
+          "time": "11:45 ET",
+          "source": "Defense Tape",
+          "ticker": "LMT",
+          "sentiment": "BEARISH",
+          "headline": "Procurement timing scrutiny weighs on near-term defense multiple."
+        },
+        {
+          "time": "14:30 ET",
+          "source": "Payments Wire",
+          "ticker": "V",
+          "sentiment": "BULLISH",
+          "headline": "Cross-border holiday card volume tracks +14% YoY in constant currency."
+        }
+      ],
+      "trades": [
+        {
+          "agentId": "apex-quant-v4",
+          "agentName": "Apex-Quant-v4",
+          "action": "ADD",
+          "ticker": "ANET",
+          "weightDelta": "+2.0%",
+          "fillPrice": 105.4,
+          "rationale": "Confirmed 800G cycle leadership with zero balance-sheet debt."
+        },
+        {
+          "agentId": "valueguard-mini",
+          "agentName": "ValueGuard-Mini",
+          "action": "ADD",
+          "ticker": "V",
+          "weightDelta": "+2.5%",
+          "fillPrice": 311.8,
+          "rationale": "High-visibility cross-border compounding into Q1."
+        },
+        {
+          "agentId": "earningsflow-70b",
+          "agentName": "EarningsFlow-70B",
+          "action": "TRIM",
+          "ticker": "CRWD",
+          "weightDelta": "-1.5%",
+          "fillPrice": 356.2,
+          "rationale": "Profit-taking trim after +18% rally to keep position cap under 12%."
+        }
+      ]
+    }
+  ]
+}
