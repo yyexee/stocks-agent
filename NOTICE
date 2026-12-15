@@ -1,0 +1,9 @@
+stocks-agent
+
+A fork of yyexee/risk-aware-trading-agents
+https://github.com/yyexee/stocks-agent
+License: MIT (original LICENSE kept unchanged)
+
+Changes in this fork
+  1. Renamed and presented as "stocks agent".
+  2. README title and description lead with the keyword "stocks agent".
